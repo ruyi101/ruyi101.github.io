@@ -113,6 +113,13 @@
   ],
   "publications": [
     {
+      "name": "Critical Dynamics of Long-Range O(N) Models with Reversible Mode Coupling",
+      "publisher": "arXiv:2612.15960",
+      "releaseDate": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.15960",
+      "summary": "With M. Swailem and U. C. Täuber."
+    },
+    {
       "name": "A Minimal Model of Representation Collapse: Frustration, Stop-Gradient, and Dynamics",
       "publisher": "arXiv:2604.09979",
       "releaseDate": "2026-01-01",
@@ -187,7 +194,7 @@
       "publisher": "Scientific Reports 11 (2021)",
       "releaseDate": "2021-01-01",
       "url": "",
-      "summary": "With R. I. Mukhamadiarov, S. Deng, S. R. Serrao, R. Nandi, U. C. Täuber."
+      "summary": "With R. I. Mukhamadiarov, S. Deng, S. R. Serrao, Priyanka, R. Nandi, U. C. Täuber."
     }
   ],
   "skills": [],

@@ -263,6 +263,14 @@ layout: default
           </div>
         {% endif %}
 
+        <a class="anchor" id="publications"></a>
+        <div class="card mt-3 p-3">
+          <h3 class="card-title font-weight-medium">Publications</h3>
+          <div class="publications">
+            {% bibliography --group_by none %}
+          </div>
+        </div>
+
         <!-- Awards -->
         {% if site.data.resume.awards.size > 0 %}
           <a class="anchor" id="awards"></a>
